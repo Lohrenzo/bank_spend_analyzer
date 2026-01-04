@@ -1,0 +1,14 @@
+openai
+pandas
+numpy
+pdfplumber
+pytesseract
+pdf2image
+prophet
+plotly
+streamlit
+faiss-cpu
+python-dotenv
+sqlite3
+hashlib
+faiss
